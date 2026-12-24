@@ -1,0 +1,28 @@
+NXMN PORTFOLIO WEBSITE
+
+1. SITE DEKHNA
+   Zip ko extract karo, phir index.html par double click karo. Chrome ya Edge best hai.
+
+2. VIDEOS LAGANA
+   videos folder mein VIDEO-KE-NAAM.txt khol ke dekho kaunsi file ka kya naam hoga.
+   File ko us naam se videos folder mein daalo aur page refresh karo. Code badalna nahi hai.
+   Pehli screen ke 4 letters ke clip: hero-1.mp4 se hero-4.mp4.
+   Jab tak file nahi hoti, wahan drawing dikhti hai jis par "Sample" likha hota hai.
+
+3. TEXT, CAPTIONS, INSTAGRAM USERNAMES
+   js/content.js ko Notepad mein kholo. Saara content ek hi jagah hai.
+   - Page ka username: handle: 'username'  (bina @ ke)
+   - Kisi reel ka Instagram link jodna ho to us line mein likho: link: 'https://instagram.com/reel/...'
+     Phir Comment aur Share button usi reel par jayenge.
+   - Nayi reel jodni ho to ek line copy karke uske neeche paste karo aur video ka naam badlo.
+
+4. SAARE VIDEOS LAG JAYEIN TO
+   js/content.js mein showSamples: true ko false kar do. Phir bina video wale cards nahi dikhenge.
+
+5. SITE KO ONLINE KARNA (FREE)
+   app.netlify.com/drop kholo aur ye poora folder wahan drag kar do. Link turant mil jayega.
+   Domain milne ke baad index.html mein "images/share.jpg" ki jagah poora link likh dena,
+   taaki WhatsApp par link bhejne par photo dikhe.
+
+FONTS: Yatra One, Anek Latin (free, SIL Open Font License).
+3D: three.js (MIT License).

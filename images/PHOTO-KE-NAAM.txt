@@ -1,0 +1,3 @@
+raw.jpg     Raw vs final slider: camera wala original frame (horizontal)
+final.jpg   Wahi frame, edit ke baad. Dono ka size same hona chahiye.
+Dono files hone par hi slider mein asli photos dikhengi.

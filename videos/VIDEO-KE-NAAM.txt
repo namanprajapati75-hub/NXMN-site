@@ -1,0 +1,29 @@
+Is folder mein apne videos inhi naamon se daalo (MP4, H.264). Naam bilkul same hona chahiye.
+
+PEHLI SCREEN KE LETTERS (N X M N)
+hero-1.mp4                   Pehla N: wedding clip
+hero-2.mp4                   X: event clip
+hero-3.mp4                   M: brand clip
+hero-4.mp4                   Aakhri N: AI video clip
+Ye chhote clip hain: 5 se 8 second, bina sound, 720x1280 ya 1080x1080, ek file 2 se 3 MB tak.
+Subject beech mein rakho. File nahi hogi to usi kaam ka work video chalega, wo bhi nahi to rangeen light.
+
+HOME PAGE
+showreel.mp4                 Showreel (vertical 9:16)
+work-smith-singh.mp4         vertical
+work-half-marathon.mp4       horizontal 16:9
+work-wedding.mp4             vertical
+work-zaare-plywood.mp4       vertical
+work-puri-marathon.mp4       horizontal 16:9
+work-spectrum-stories.mp4    vertical
+ai-lab-raw.mp4               AI ka original output
+ai-lab-final.mp4             Tumhara final edit
+
+REELS PAGE (sab vertical 9:16)
+ai-1.mp4 se ai-8.mp4
+rourkela-1.mp4 se rourkela-8.mp4
+edit-1.mp4 se edit-10.mp4
+meme-1.mp4 se meme-8.mp4
+
+SIZE
+Reel 1080x1920 rakho, ek file 10 se 15 MB tak. Badi file se site phone par dheere khulegi.
